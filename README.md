@@ -111,7 +111,7 @@ Tools: Power BI, SQL
 
 ## Contact
 
-- Email: ahmedmanaa2001@gmail.com
+- LinkedIn: https://linkedin.com/in/ahmed-mannaa-7942893b1
 - GitHub: https://github.com/ahmedmanaa2001-lab
 
 ## Notes
